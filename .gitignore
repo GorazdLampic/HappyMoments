@@ -42,3 +42,8 @@ google-services.json
 /app/
 _align2.mjs
 _*.mjs
+
+# social-agent secrets - never commit
+social-agent/config/pinterest_app.json
+social-agent/config/pinterest_token.json
+social-agent/config/metricool_token.json
